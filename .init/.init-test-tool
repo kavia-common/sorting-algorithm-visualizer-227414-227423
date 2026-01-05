@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/sorting-algorithm-visualizer-227414-227423/sorting_visualizer_frontend"
+}
